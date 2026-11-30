@@ -26,8 +26,10 @@ The live catalog currently returns four active cash audience offers at
 **$0.05 USD per delivered record** and a 40-record / **$2.00 minimum** before
 applicable taxes. Quotes enforce current capacity and product-specific limits.
 The only allowed purpose currently returned for Consumer Data and Consumer
-Intent is `audience_marketing`; Business Data and B2B Intent use
-`business_research`. Each product's catalog schema and the delivered order's
+Intent is `audience_marketing`; Business Data and B2B Intent support
+`business_research`, `b2b_prospecting`, `lead_generation`, `sales_outreach`
+and `business_development`, as selected for the signed order. Contact details
+alone do not establish permission to contact. Each product's catalog schema and the delivered order's
 license determine the supported filters and output fields. Do not copy all
 filter fields into an output-field promise.
 
@@ -35,7 +37,9 @@ filter fields into an output-field promise.
 
 **Business Data — Advanced audience search**  
 Configure a B2B audience using only the filters returned by the active catalog
-schema. The allowed use is `business_research`, not sales or marketing outreach.
+schema. Select the signed order's permitted B2B purpose: `business_research`,
+`b2b_prospecting`, `lead_generation`, `sales_outreach` or `business_development`.
+Contact details alone do not establish permission to contact.
 Marketing, Sales, Engineering, Finance, Human Resources and Operations are
 department presets of this product, not separate supplier products or
 permissions. The currently listed output fields are first name, last name,
@@ -44,7 +48,9 @@ business email and LinkedIn URL.
 **B2B Intent**  
 Configure a B2B audience with the supported company/person criteria and
 available intent event date, topic and score filters. The allowed use is
-`business_research`. The live catalog defines the permitted filters and the
+`business_research`, `b2b_prospecting`, `lead_generation`, `sales_outreach`
+or `business_development`, as selected for the signed order. Contact details
+alone do not establish permission to contact. The live catalog defines the permitted filters and the
 order policy defines the output fields.
 
 **Consumer Data**  
