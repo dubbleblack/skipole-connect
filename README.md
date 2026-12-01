@@ -13,6 +13,54 @@ Skipole is an AI-native data broker. We source good data and make it easy to buy
 
 **Website purchasing is live:** [browse the marketplace](https://skipoledata.com/marketplace) for four active audience capabilities: Consumer Data, Consumer Intent, Business Data, and B2B Intent. The live catalog currently lists PAYG at $0.05 per delivered record; a 40-record order is $2.00 before applicable taxes. Each product's quote enforces its current quantity and supplier-capacity limits. Customer-approved hosted Checkout and authenticated delivery are required. No subscription or prepaid credits are required.
 
+## Use Skipole in existing AI and automation workflows
+
+Buy licensed Consumer Data, Consumer Intent, Business Data or B2B Intent from
+[the self-service marketplace](https://skipoledata.com/marketplace?utm_source=github&utm_medium=referral&utm_campaign=revenue_activation).
+PAYG starts at **$0.05 per delivered record**, with purchases starting at **$2
+before tax**. No mandatory subscription or sales call. Availability, supported
+filters and licensed uses are shown by the live catalog and signed quote.
+
+You do not need a new Skipole integration service to start exploring these
+platforms' existing HTTP or custom MCP facilities:
+
+| Platform | Existing facility and first action | Verification boundary |
+| --- | --- | --- |
+| Gumloop | [Customize → Connectors → Add Custom MCP](https://docs.gumloop.com/nodes/mcp/custom_mcp_servers). Enter the Skipole remote MCP URL below, use detected OAuth, authorize your own Skipole account and attach the connection to your agent. | Gumloop documents remote custom MCP and OAuth; an end-to-end Skipole/Gumloop session is not independently verified. This is not a built-in catalog listing. |
+| MindStudio | Add its existing [HTTP Request block](https://university.mindstudio.ai/building-ai-agents/blocks-reference/http-request). Start with the public catalog GET below; keep any later customer key in the platform's secure configuration. | HTTP facility documented; no published Skipole-specific integration or paid MindStudio flow is claimed. |
+| Cargo | Use the existing [HTTP integration](https://docs.getcargo.ai/integration/http) and Call action. Start with the public catalog; configure a customer REST key as a Secret header only for authenticated reads or quote preparation. | No new custom-integration server is required for HTTP calls. Native provider listing and an end-to-end paid Cargo flow are not verified. |
+| Relevance AI | Agent → Tools → Add MCP → Connect my own, using its [MCP client](https://relevanceai.com/docs/integrations/mcp/mcp-client). Supply the Skipole server URL and the authentication the client supports. | Custom remote MCP is documented; Skipole OAuth interoperability must be checked in the actual client. Do not invent a client secret or treat a custom connection as marketplace acceptance. |
+| Activepieces | Add the existing [HTTP piece](https://www.activepieces.com/pieces/http) for catalog reads or the [MCP Client piece](https://www.activepieces.com/pieces/mcp-client) for an authenticated remote connection. | These are existing generic pieces, not an accepted Skipole-specific piece or verified paid native purchase. |
+
+- **Public catalog:** `GET https://skipole-data-platform.replit.app/api/v1/catalog`
+  (metadata only; no authentication, payment or supplier build).
+- **Remote MCP:** `https://skipole-data-platform.replit.app/mcp`
+  (Streamable HTTP; Skipole OAuth authorization code + PKCE).
+- **REST authentication:** the customer's workspace-scoped
+  `Authorization: Bearer …` key; never a founder, supplier or shared reviewer key.
+- **Public packages:** [JavaScript @skipole/sdk](https://www.npmjs.com/package/@skipole/sdk)
+  and [Python skipole-data](https://pypi.org/project/skipole-data/). Package
+  installation is not independent verification of a paid SDK transaction.
+
+For a recurring agency or application workflow, save the supported configuration,
+request a fresh signed quote when another batch is needed, show its approval link
+to the customer, then retrieve the customer's owned paid delivery through CSV or
+REST. **Every new purchase requires customer approval through hosted Checkout.**
+Do not schedule automatic purchases, retry payment, or use the legacy credit
+estimator for these four cash-priced products. Re-reading an existing delivery
+is not a new purchase; repeat orders may include previously purchased records.
+No automatic net-new deduplication or data-refresh guarantee is promised.
+
+MCP prepares quotes and accesses authorized existing orders; it is not an
+autonomous payment rail. CSV/REST are the verified delivery path; paid MCP/SDK
+round trips are not independently verified. Product/order-specific licensing,
+retention and applicable contact permissions still apply. Do not place licensed
+records into a shared public agent template or use them for model training.
+
+See the [purchase quickstart](./START-HERE.md),
+[hosted purchase contract](./HOSTED-PURCHASES.md) and
+[current tool inventory](./MCP-TOOL-INVENTORY.md).
+
 ## Current service boundary
 
 - The public catalog and public pricing routes expose metadata only. The current catalog returns products available for purchase, not planned capabilities.
