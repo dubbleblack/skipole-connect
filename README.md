@@ -61,6 +61,33 @@ See the [purchase quickstart](./START-HERE.md),
 [hosted purchase contract](./HOSTED-PURCHASES.md) and
 [current tool inventory](./MCP-TOOL-INVENTORY.md).
 
+## Recurring prospect delivery with Skipole Autopilot
+
+Prefer a monthly allocation instead of configuring each purchase?
+[Skipole Autopilot](https://skipoledata.com/autopilot?utm_source=github&utm_medium=referral&utm_campaign=autopilot_launch)
+analyzes your business website and automatically identifies supported audience
+targeting. Enter your website, choose a plan and subscribe.
+
+| Plan | Monthly price (USD) | Licensed B2B prospects per period |
+| --- | --- | --- |
+| Launch | $34 | 100 |
+| Grow | $96 | 500 |
+| Scale | $170 | 1,000 |
+
+Prospects are delivered to the customer workspace and downloadable CSV.
+Downloads expire after seven days; undelivered allocation is refunded
+proportionally. Website analysis is included. Managed email, independent email
+verification, guaranteed deliverability and sales outcomes are not included.
+Product licensing and applicable contact requirements still apply. These are
+recurring prospect-delivery plans, not the optional marketplace discount
+memberships. Customers authorize their own subscription payment in hosted
+Stripe Checkout; no agent may pay on their behalf.
+
+For one-off data purchases, [use the marketplace](https://skipoledata.com/marketplace?utm_source=github&utm_medium=referral&utm_campaign=revenue_activation).
+The live [Autopilot offer](https://skipoledata.com/api/v1/public/autopilot/offer)
+reports current plan availability. Public availability is not evidence of a
+paid customer or a verified paid recurring delivery.
+
 ## Current service boundary
 
 - The public catalog and public pricing routes expose metadata only. The current catalog returns products available for purchase, not planned capabilities.
@@ -92,10 +119,11 @@ GitHub publication from community posts that still require an authorized owner.
 The live marketplace has four audience capabilities. Business Data also offers
 Marketing, Sales, Engineering, Finance, Human Resources and Operations department
 filters; these are configurations of one product, not separate supplier products
-or permitted purposes. The Marketing department filter does not grant marketing
-or sales-outreach rights.
+or permitted purposes. Department filters do not independently grant contact permission.
 Consumer Data and Consumer Intent use `audience_marketing`; Business Data and
-B2B Intent use `business_research`. The live catalog remains authoritative for
+B2B Intent support `business_research`, `b2b_prospecting`, `lead_generation`,
+`sales_outreach` and `business_development` when selected in the signed order.
+Contact details alone do not establish a lawful basis to contact. The live catalog remains authoritative for
 per-product filters, output fields, quantity limits and current availability.
 See [configured and repeat purchases](./HOSTED-PURCHASES.md#configurable-audiences-and-repeat-purchases)
 for the additive SDK/MCP input and its publication boundary. Paid developer
