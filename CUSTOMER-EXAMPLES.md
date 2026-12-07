@@ -12,6 +12,22 @@ Paid REST commerce was verified with an authorized internal purchase. SDK
 installation/import and read-only Claude MCP access are verified; paid SDK/MCP
 native-client purchases are **not** independently verified.
 
+## Buy data once or receive prospects each month
+
+For **agency campaign audiences and application data**, use [Skipole Data](https://skipoledata.com/marketplace?utm_source=github&utm_medium=referral&utm_campaign=customer_examples&utm_content=data). Choose the supported audience, review its licensed use and current quote, then approve your own hosted payment. PAYG starts at $0.05 per delivered record with a 40-record / $2 minimum before applicable tax. No sales call or mandatory subscription.
+
+For **recurring business-prospect delivery**, use [Skipole Autopilot](https://skipoledata.com/autopilot?utm_source=github&utm_medium=referral&utm_campaign=customer_examples&utm_content=autopilot): enter your business website, choose a plan and subscribe. AI identifies supported buyer targeting automatically; manual audience configuration is not required before subscription.
+
+| Plan | Monthly USD | Licensed B2B prospects per subscription period |
+| --- | --- | --- |
+| Launch | $34 | 100 |
+| Grow | $96 | 500 |
+| Scale | $170 | 1,000 |
+
+Autopilot delivers to your customer workspace and downloadable CSV and replenishes each paid period. Downloads expire after seven days. Undelivered allocation is subject to the proportional shortfall-refund policy. Website analysis is included; managed email campaigns, independent address verification, guaranteed deliverability and sales outcomes are not. Customers authorize their own payment. Product licensing and applicable contact obligations still apply.
+
+For recurring customer work, do not substitute this subscription for an autonomous PAYG buying loop: each separate marketplace order still requires its own customer-approved payment. [Current Autopilot availability](https://skipoledata.com/api/v1/public/autopilot/offer) is authoritative. Public offers are not evidence of external revenue or a paid SDK/MCP test.
+
 ## Choose the job you want to do
 
 | Goal | Working example | Customer's purchase |
