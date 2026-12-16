@@ -13,6 +13,14 @@ Skipole is an AI-native data broker. We source good data and make it easy to buy
 
 **Website purchasing is live:** [browse the marketplace](https://skipoledata.com/marketplace) for four active audience capabilities: Consumer Data, Consumer Intent, Business Data, and B2B Intent. The live catalog currently lists PAYG at $0.05 per delivered record; a 40-record order is $2.00 before applicable taxes. Each product's quote enforces its current quantity and supplier-capacity limits. Customer-approved hosted Checkout and authenticated delivery are required. No subscription or prepaid credits are required.
 
+## Powder. A recommendation isn't a result.
+
+A shopping agent can recommend a product from a catalog. That still does not show what the buyer chose.
+
+Keep product data, model recommendations, and purchase behavior separate. Connect them only when the source and provenance are clear. Powder is built around that gap, with available evidence and its limits visible.
+
+[See what Powder covers](https://dubbleblack.com/powder).
+
 ## Use Skipole in existing AI and automation workflows
 
 Buy licensed Consumer Data, Consumer Intent, Business Data or B2B Intent from
