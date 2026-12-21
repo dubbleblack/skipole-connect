@@ -9,7 +9,7 @@ version `0.1.0-alpha.3` as **active and latest**. Its AI-native, four-product
 metadata update was published by the existing `publish_mcp=true` GitHub Actions workflow
 and verified through the exact-version Registry API.
 [Python is published on PyPI as `skipole-data`](https://pypi.org/project/skipole-data/).
-[`@skipole/sdk@0.1.0-alpha.3` is published on npm](https://www.npmjs.com/package/@skipole/sdk/v/0.1.0-alpha.3).
+[`@skipole/sdk@0.1.0-alpha.4` is published on npm](https://www.npmjs.com/package/@skipole/sdk/v/0.1.0-alpha.4).
 The current PyPI release is [`skipole-data 0.1.0a3`](https://pypi.org/project/skipole-data/0.1.0a3/);
 the distribution workflow independently verified the published wheel.
 Default public installation, the client import and TypeScript declarations are
